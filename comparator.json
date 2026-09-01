@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Spherical.eLpNorm_sphericalMaximal_le",
+    "Spherical.eLpNorm_sphericalMaximal_ge_of_le_criticalExponent"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
