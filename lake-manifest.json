@@ -101,6 +101,6 @@
    "inputRev": "v4.33.0-rc1",
    "inherited": true,
    "configFile": "lakefile.toml"}],
- "name": "lean_stein_bourgain_palomar",
+ "name": "«lean-stein-bourgain-palomar»",
  "lakeDir": ".lake",
  "fixedToolchain": false}
