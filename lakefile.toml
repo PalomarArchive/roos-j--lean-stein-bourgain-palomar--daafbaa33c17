@@ -2,7 +2,7 @@ name = "lean-stein-bourgain-palomar"
 defaultTargets = ["Challenge", "Solution"]
 
 [[require]]
-name = "lean-spherical"
+name = "lean_spherical"
 git = "https://github.com/roos-j/lean-spherical.git"
 rev = "58001c8920b47d14a6f5a7959395788d8fc26843"
 
