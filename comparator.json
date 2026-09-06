@@ -3,7 +3,7 @@
   "solution_module": "Solution",
   "theorem_names": [
     "Spherical.eLpNorm_sphericalMaximal_le",
-    "Spherical.eLpNorm_sphericalMaximal_ge_of_le_criticalExponent"
+    "Spherical.eLpNorm_sphericalMaximal_eq_top_of_le_criticalExponent"
   ],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
 }
